@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class volumeinput{
+public class areaofcircleinput{
     public static void main(String[]argss){
         Scanner sc = new Scanner (System.in);
         System.out.println("enter radius :");
