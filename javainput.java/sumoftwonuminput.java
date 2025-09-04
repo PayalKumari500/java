@@ -12,4 +12,4 @@ public class sumoftwonuminput{
         System.out.println("the number of sum is  :"+sum); // or ye print ho jayegi
 
     }
-}
+} 
