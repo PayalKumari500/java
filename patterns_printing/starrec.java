@@ -22,10 +22,9 @@
 
 //     }
 // }
-
 //same question diff method :
 
-
+import java.util.Scanner;
 public class starrec{
     public static void main(String[]argss){
         Scanner sc = new Scanner(System.in);
